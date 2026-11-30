@@ -857,14 +857,6 @@ Share the lockfile and relevant project configuration, not the entire installed 
 > [!NOTE]
 > `renv` is introduced here for awareness. It is not required for the introductory exercise. Do not initialize it inside a report chunk or run it repeatedly while knitting. If you want to experiment, start in a separate test project.
 
-### 12.4. Version control and sharing (optional)
-
-Git allows you to record changes to your source files over time. GitHub is one service for hosting Git repositories and collaborating on those files. Version control is valuable for recording which code produced a particular report. It does not replace backups or dependency management.
-
-For a reproducible report, share the `.Rmd` source, the required input data (if permitted), any scripts or supporting files, a description of how to run the analysis, and, where used, the package lockfile. A rendered report can be shared as an additional convenient result.
-
-For real biomedical projects, never upload identifiable patient information, confidential data, credentials, or restricted files to a public repository. Use appropriate institutional storage and access controls. Even a generated table, figure, or HTML report can contain sensitive information. The datasets used in this course are artificial examples.
-
 ---
 
 ## 13. Common R Markdown errors and troubleshooting
