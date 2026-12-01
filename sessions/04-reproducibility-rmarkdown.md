@@ -103,7 +103,6 @@ A more detailed explanation of file paths when knitting is provided in Section 1
 | `.pdf` | Rendered document with a fixed page layout |
 | `.docx` | Rendered Word document that can be edited in Word |
 
-A normal `.md` file can display a block of R code, but displaying that file on GitHub does not execute the code. Likewise, GitHub does not automatically knit an `.Rmd` file simply because you upload it.
 
 ### 2.1. How does R Markdown work?
 
