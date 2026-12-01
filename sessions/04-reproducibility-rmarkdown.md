@@ -99,6 +99,9 @@ A more detailed explanation of file paths when knitting is provided in Section 1
 | `.R` | R script containing R code and comments |
 | `.md` | Markdown text, useful for documentation such as this GitHub tutorial |
 | `.Rmd` | R Markdown source containing formatted text and executable code |
+| `.html` | Rendered document that opens in a web browser |
+| `.pdf` | Rendered document with a fixed page layout |
+| `.docx` | Rendered Word document that can be edited in Word |
 
 
 ### 2.1. How does R Markdown work?
