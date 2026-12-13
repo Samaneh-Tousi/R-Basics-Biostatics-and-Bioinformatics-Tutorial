@@ -162,15 +162,12 @@ Do not repeatedly install packages every time you knit a report. Installation ca
 
 ### 3.2. Check Pandoc
 
-RStudio normally provides Pandoc. You can check whether it is available:
+RStudio normally provides Pandoc. You can check in the R Console whether it is available to convert the intermediate document into the requested output format.
 
 ```r
 rmarkdown::pandoc_available()
 rmarkdown::pandoc_version()
 ```
-
-Start with HTML output. PDF rendering has additional requirements, explained in Section 9.
-
 ---
 
 ## 4. Creating your first R Markdown document
