@@ -200,7 +200,25 @@ mean(values)
 The mean of these values is `r mean(values)`.
 ````
 
-Click **Knit**. The report should show the mean, 20, and include that value inside the last sentence.
+Click the **Knit** button at the top of the RStudio Source pane.
+
+RStudio will execute the R code chunks, process the Markdown text, and combine the text, code, and results into a formatted HTML report.
+
+Once the knitting process is complete:
+
+- An `.html` file will be generated and saved in the same folder as your `.Rmd` file by default.
+- The generated report will automatically open in a preview window or in your web browser, depending on your RStudio settings.
+- You can also locate the generated `.html` file on your computer and double-click it to open it in your default web browser.
+
+In the generated report, you should see the calculated mean of **20**, which is also dynamically inserted into the last sentence using inline R code.
+
+Unlike the original `.Rmd` file, the generated HTML file is a formatted report that can be viewed and shared with others without requiring R or RStudio.
+
+Try changing the values in your R code and clicking **Knit** again. Notice how both the calculated result and the value within the last sentence are automatically updated in the generated report.
+
+<img src="../assets/First%20R%20Markdown%20Report.png"
+     alt="First R Markdown Report"
+     width="700">
 
 The `.Rmd` file is your **source document**. The generated `example-report.html` is the output. If you want to modify the analysis, edit the source and knit it again, rather than editing the generated HTML file.
 
