@@ -306,7 +306,7 @@ Both editing modes work with the same `.Rmd` file. Switching between them does n
 
 For this tutorial, we will initially use **Source mode** to understand the underlying Markdown syntax and the structure of an R Markdown document. Once you become comfortable with the syntax, you can explore Visual mode for more convenient report writing.
 
-**Try it yourself:** Open your first R Markdown document and switch between Source and Visual modes. Observe how the same content is presented differently in each mode. Then click **Knit** to generate the HTML report and compare the final output with both editing modes.
+**Try it yourself:** You may switch between Source and Visual modes. Observe how the same content is presented differently in each mode. Then click **Knit** to generate the HTML report and compare the final output with both editing modes.
 
 
 ---
