@@ -1264,7 +1264,6 @@ Before sharing or submitting your report, check the following:
 - [ ] The computing environment is documented, for example with `sessionInfo()`.
 - [ ] The full report knits successfully in a fresh R session.
 - [ ] The rendered report opens correctly, and the source and required supporting files can be shared appropriately.
-- [ ] Any human participant data or identifiable information are shared only with appropriate permission and in accordance with the project’s data-protection requirements. Review the rendered output before sharing it, including tables and individual-level plots.
 
 ---
 
