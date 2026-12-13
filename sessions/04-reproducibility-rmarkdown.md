@@ -452,7 +452,29 @@ The chunk label, `calculate-average`, is a name for the chunk, not an R object. 
 
 When knitting, chunks are processed from top to bottom. Objects created in an earlier evaluated chunk are available to later chunks in that rendering session.
 
-You can insert a chunk using **Insert → R**, or the keyboard shortcut in Section 14. The green Run button beside a chunk runs that chunk interactively. Use **Knit** to generate the full report.
+#### Inserting and running R code chunks
+
+RStudio provides several built-in tools to help you insert, execute, and manage R code chunks within an R Markdown document.
+
+- **Insert a code chunk:** Click the **Insert Chunk** button (the green icon with a plus sign) in the Source pane toolbar and select **R** from the dropdown menu. Alternatively, use the keyboard shortcut described in Section 14. RStudio will automatically insert an empty R code chunk at your current cursor position.
+
+- **Run a code chunk:** Click the green triangular **Run Current Chunk** button at the top-right corner of a code chunk to execute only that chunk interactively. Depending on your RStudio settings, the results will appear directly below the chunk or in the Console. This is particularly useful for testing your code and identifying errors while developing your analysis.
+
+- **Knit the document:** Click the **Knit** button to process the entire R Markdown document. By default, RStudio executes the R code chunks in order in a separate R session, combines the computational results with the Markdown text, and generates the final report in the specified output format (e.g., HTML).
+
+<p align="center">
+  <img src="../assets/rstudio_r_markdown_workflow_guide.png"
+       alt="Inserting, running, and knitting R code chunks in RStudio"
+       width="900">
+  <br>
+  <em>Illustration of the three main controls for working with R Markdown in RStudio: inserting a new R code chunk, running an individual chunk interactively, and knitting the entire document to generate the final report.</em>
+</p>
+
+> **Important:** Running an individual code chunk is not the same as knitting the entire document. When running chunks interactively, R can access objects that already exist in your Global Environment. However, when knitting, RStudio normally starts a separate R session. Therefore, all objects, required packages, and data must be created or loaded within the R Markdown document itself.
+
+This distinction is particularly important for **reproducibility**, as your report should be generated successfully without relying on objects that were previously created in your interactive R session.
+
+**Good practice:** Run individual code chunks while developing and testing your analysis, and regularly knit the entire document to ensure that your analysis is reproducible from beginning to end.
 
 ### 7.2. Chunk options
 
