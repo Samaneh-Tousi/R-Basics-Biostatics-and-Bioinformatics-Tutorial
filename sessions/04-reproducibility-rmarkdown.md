@@ -238,7 +238,76 @@ Inline R expressions can also be inserted inside Markdown text (Section 7).
 
 ### 4.2. Source and Visual editing modes
 
-RStudio may offer **Source** and **Visual** editing modes. Source mode shows the Markdown syntax directly; Visual mode provides a more document-like editor. Both edit the same `.Rmd` file. For this tutorial, use Source mode initially so that you can understand the syntax.
+RStudio may offer **Source** and **Visual** editing modes. 
+
+### Source and Visual editing modes
+
+RStudio provides two editing modes for working with R Markdown (`.Rmd`) documents: **Source mode** and **Visual mode**.
+
+You can switch between these modes using the **Source** and **Visual** buttons at the top-left of the Source pane in RStudio.
+
+#### Source mode
+
+In **Source mode**, you directly write and edit the underlying syntax of an R Markdown document, including:
+
+- YAML metadata at the beginning of the document.
+- Markdown syntax for formatting text.
+- R code chunks for performing calculations and data analysis.
+- Inline R code for dynamically inserting computational results into sentences.
+
+For example, you use `##` to create a heading, `**text**` to make text bold, and triple backticks to define R code chunks.
+
+<p align="center">
+  <img src="../assets/rstudio-source-mode.png"
+       alt="RStudio Source editing mode"
+       width="850">
+  <br>
+  <em>RStudio Source mode: the underlying Markdown syntax, YAML metadata, and R code chunks are directly visible and editable.</em>
+</p>
+
+Source mode is particularly useful when learning R Markdown because it allows you to understand how the document is structured and how its formatting is defined.
+
+#### Visual mode
+
+In **Visual mode**, you work with a document-like editor, similar to Microsoft Word.
+
+Instead of manually writing Markdown formatting symbols, you can use the formatting toolbar to:
+
+- Create headings and subheadings.
+- Apply bold and italic formatting.
+- Create numbered and bulleted lists.
+- Insert images, tables, and hyperlinks.
+- Insert and edit R code chunks.
+
+RStudio automatically translates these formatting actions into Markdown syntax in the underlying `.Rmd` file.
+
+<p align="center">
+  <img src="../assets/rstudio-visual-mode.png"
+       alt="RStudio Visual editing mode"
+       width="850">
+  <br>
+  <em>RStudio Visual mode: text is displayed in a formatted, document-like editor while R code chunks remain accessible and editable.</em>
+</p>
+
+#### Comparing Source and Visual modes
+
+| Feature | Source mode | Visual mode |
+|---|---|---|
+| Markdown syntax | Directly visible | Mostly hidden |
+| Text formatting | Using Markdown symbols | Using formatting toolbar |
+| R code chunks | Visible and editable | Visible and editable |
+| File extension | `.Rmd` | `.Rmd` |
+| Main advantage | Understanding the underlying syntax | Convenient document editing |
+| Requires knitting | Yes | Yes |
+
+Both editing modes work with the same `.Rmd` file. Switching between them does not create a separate document.
+
+> **Important:** Visual mode is not the final rendered report. It is simply an alternative way of editing the source document. In both modes, you still need to click **Knit** to generate the final HTML, PDF, or Word report, depending on your selected output format.
+
+For this tutorial, we will initially use **Source mode** to understand the underlying Markdown syntax and the structure of an R Markdown document. Once you become comfortable with the syntax, you can explore Visual mode for more convenient report writing.
+
+**Try it yourself:** Open your first R Markdown document and switch between Source and Visual modes. Observe how the same content is presented differently in each mode. Then click **Knit** to generate the HTML report and compare the final output with both editing modes.
+
 
 ---
 
