@@ -14,7 +14,7 @@ By the end of the session, you should be able to:
 
 ## 1. Setup and example data
 
-The examples use base R and the `tidyverse`. The base pipe `|>` requires R 4.1 or later.
+The examples use base R and the `tidyverse`. 
 
 ```{r}
 library(tidyverse)
@@ -36,6 +36,7 @@ gene_expression
 ```
 
 `tibble()` creates a tidyverse-style data frame: rows hold observations and columns hold variables. It prints neatly in the console and avoids some automatic conversions.
+
 `sample_id` identifies each sample, `condition` identifies its group, and the remaining columns contain example expression values. These are invented teaching values, not raw RNA-seq counts. Thresholds used below are illustrative and should not be treated as biological or clinical cutoffs.
 
 ## 2. Functions
@@ -100,7 +101,7 @@ map_chr(gene_expression$TP53, classify_expression)
 For column-wise decisions in a data frame, `case_when()` is often more direct:
 
 ```{r}
-gene_expression |>
+gene_expression %>%
   mutate(
     TP53_category = case_when(
       TP53 > 10 ~ "High",
@@ -144,7 +145,7 @@ mean_results
 For many data-frame summaries, a vectorized `dplyr` operation is shorter than a loop:
 
 ```{r}
-gene_expression |>
+gene_expression %>%
   summarise(across(all_of(genes), mean))
 ```
 
@@ -186,13 +187,13 @@ With these values, the loop stops at a threshold of `2000`, where four samples p
 First, reshape the data and calculate each gene's mean in each condition:
 
 ```{r}
-mean_by_condition <- gene_expression |>
+mean_by_condition <- gene_expression %>%
   pivot_longer(
     cols = all_of(genes),
     names_to = "gene",
     values_to = "expression"
-  ) |>
-  group_by(condition, gene) |>
+  ) %>%
+  group_by(condition, gene) %>%
   summarise(mean_expression = mean(expression), .groups = "drop")
 
 mean_by_condition
@@ -201,7 +202,7 @@ mean_by_condition
 Put the condition means in separate columns, then calculate log2 fold change and classify the result:
 
 ```{r}
-mean_wide <- mean_by_condition |>
+mean_wide <- mean_by_condition %>%
   pivot_wider(names_from = condition, values_from = mean_expression)
 
 classify_fold_change <- function(log2fc) {
@@ -214,7 +215,7 @@ classify_fold_change <- function(log2fc) {
   }
 }
 
-gene_results <- mean_wide |>
+gene_results <- mean_wide %>%
   mutate(
     log2FC = calculate_log2fc(Treatment, Control),
     fold_change_class = map_chr(log2FC, classify_fold_change)
@@ -324,7 +325,7 @@ map_chr(c(100, 500, 1800, 3000), classify_cell_quality)
 cell_qc <- tibble(
   cell_id = paste0("Cell_", 1:6),
   detected_genes = c(150, 300, 1200, 2400, 2800, 5000)
-) |>
+) %>%
   mutate(qc_status = map_chr(detected_genes, classify_cell_quality))
 
 cell_qc
