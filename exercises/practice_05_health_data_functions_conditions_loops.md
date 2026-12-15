@@ -1,19 +1,8 @@
 # Session 05 Practice: Functions, Conditions, and Loops with Health Data
 
-This exercise reuses the artificial health dataset from **Practice 4: Visualize the health measurements** in Session 04. You will use functions, conditions, and loops to classify BMI values and summarize measurements. The cutoffs are for programming practice only; they are not clinical recommendations.
+Use again the full cleaned, wide-format dataset exported at the end of Session 02.
 
 ## Prepare the data
-
-Continue in the R Project used for Session 04. If `health_data` is not already loaded, import the cleaned, wide-format file:
-
-```{r}
-library(tidyverse)
-
-health_data <- read_csv(
-  "assets/clean_human_health_data.csv",
-  show_col_types = FALSE
-)
-```
 
 Check the column names before starting:
 
