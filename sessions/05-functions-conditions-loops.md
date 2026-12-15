@@ -1,7 +1,5 @@
 # Session 05: Functions, Conditions, and Loops
 
-**Course Slack:** [Join the `r-course-2026` channel](https://join.slack.com/share/enQtMTIxMDUwNzQzNDQ5MTUtZmQ1MDIwMzZkOTY4OGIzYzFkNDk3MTlmNGZiNjA1YmVjODA0ZGFjMDY3YTgyOWE3MTg1ZGQxOTRjZjA5OGMwMA) to practise R, work on exercises, and ask questions.
-
 This session introduces three ways to make R code reusable and flexible: functions, conditional statements, and loops. Examples use a small synthetic gene-expression dataset.
 
 ## Learning objectives
@@ -19,9 +17,6 @@ By the end of the session, you should be able to:
 The examples use base R and the `tidyverse`. The base pipe `|>` requires R 4.1 or later.
 
 ```{r}
-# Run once if tidyverse is not installed:
-# install.packages("tidyverse")
-
 library(tidyverse)
 ```
 
