@@ -1,6 +1,6 @@
 # Session 05 Practice: Functions, Conditions, and Loops with Health Data
 
-Use again the full cleaned, wide-format dataset exported at the end of Session 02.
+Use again the full cleaned, wide-format dataset exported at the end of Session 02 exercise.
 
 ## Prepare the data
 
