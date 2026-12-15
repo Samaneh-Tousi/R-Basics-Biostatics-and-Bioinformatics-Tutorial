@@ -78,13 +78,6 @@ while (i <= min(5, length(health_data$BMI))) {
 
 If your BMI column has a different name, replace `BMI` with the correct name.
 
-## Review your results
 
-Answer briefly in comments or below your code:
+Save your work in the R Project as `practice_05_health_data.R` and upload it privately in Slack.
 
-1. Which part of the exercise uses a function that handles one value at a time?
-2. Why should missing values be handled explicitly when calculating means or assigning categories?
-3. Did the summaries for `"Unknown"` smoking status include that group? How many actual missing smoking-status values were present?
-4. Which task could be written more compactly with a vectorized `dplyr` operation, and why is it still useful to practise loops?
-
-Save your work in the R Project as `practice_05_health_data.R`.
