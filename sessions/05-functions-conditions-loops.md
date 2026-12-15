@@ -35,6 +35,7 @@ genes <- c("TP53", "MYC", "GAPDH")
 gene_expression
 ```
 
+`tibble()` creates a tidyverse-style data frame: rows hold observations and columns hold variables. It prints neatly in the console and avoids some automatic conversions.
 `sample_id` identifies each sample, `condition` identifies its group, and the remaining columns contain example expression values. These are invented teaching values, not raw RNA-seq counts. Thresholds used below are illustrative and should not be treated as biological or clinical cutoffs.
 
 ## 2. Functions
